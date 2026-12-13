@@ -10,7 +10,6 @@ const htmlOnly = args.has("--html-only");
 const linksOnly = args.has("--links-only");
 const checkExternal = args.has("--external");
 const siteOrigin = "https://webtool-labs.com";
-const adsenseLoaderPages = new Set(["index.html"]);
 const errors = [];
 const warnings = [];
 const execFileAsync = promisify(execFile);
@@ -86,11 +85,8 @@ for (const file of htmlFiles) {
 
   if (!linksOnly) {
     const hasAdsenseLoader = /pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js/i.test(html);
-    if (adsenseLoaderPages.has(rel) && !hasAdsenseLoader) {
-      report(file, "トップページにAdSenseローダーがありません");
-    }
-    if (!adsenseLoaderPages.has(rel) && hasAdsenseLoader) {
-      report(file, "AdSenseローダーはトップページ以外に設置しない方針です");
+    if (hasAdsenseLoader) {
+      report(file, "広告は掲載しない方針です（2026-12-13）。AdSenseローダーを外してください");
     }
 
     if (!/^\s*<!doctype html>/i.test(html)) report(file, "DOCTYPEがありません");
@@ -142,9 +138,6 @@ for (const file of htmlFiles) {
         if (!new RegExp(`<meta\\b[^>]*\\bname=["']${key}["'][^>]*\\bcontent=`, "i").test(html)) {
           report(file, `${key} がありません`);
         }
-      }
-      if (!/<meta\b[^>]*\bname=["']google-adsense-account["'][^>]*>/i.test(html)) {
-        report(file, "google-adsense-account metaがありません");
       }
     }
 

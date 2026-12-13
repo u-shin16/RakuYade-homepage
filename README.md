@@ -45,4 +45,4 @@ sudo nginx -t
 sudo systemctl reload nginx
 ```
 
-本番反映後は、トップページ、6つのアプリ紹介、信頼性ページ、存在しないURL、`robots.txt`、`sitemap.xml`、`ads.txt` を再確認してください。
+本番反映後は、トップページ、6つのアプリ紹介、信頼性ページ、存在しないURL、`robots.txt`、`sitemap.xml` を再確認してください。

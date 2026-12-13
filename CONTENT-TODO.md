@@ -12,13 +12,13 @@
 - [ ] 各サービスの正確な料金、対応環境、アカウント削除手順、問い合わせ対応目安を確認する。
 - [ ] 本番nginxへ `deploy/nginx-security-headers.conf` の内容を適用し、既存設定との競合がないことを確認する。2026年7月23日の確認時点では、ポータルの応答に同ファイルのヘッダーは付与されていない。
 - [x] ポータルの広告ローダーをトップページだけに限定する。アプリ一覧・紹介・規約等には所有権確認用metaのみを残す。
-- [ ] AdSense管理画面で自動広告とURL除外の設定を確認し、ポータルのトップページ以外には広告を表示しない。
+- [x] ~~AdSense管理画面で自動広告とURL除外の設定を確認~~ → 2026-12-13に広告をやめた（AdSenseの読み込み・所有権meta・ads.txtを削除）。
 
 ## サブドメイン側（別リポジトリでの対応）
 
 - [ ] `henji.webtool-labs.com/login` に `noindex, nofollow` を設定する。2026年7月23日の確認時点では、robots meta、description、canonicalがない。
 - [x] `hayo.webtool-labs.com` からAdSenseコードを外す。2026-07-26、templates/index.html・landing.html・seo_base.htmlからadsbygoogleスクリプトを削除し、本番デプロイ済み。`/app`・`/`・`/privacy`で広告コードが消えていることを確認済み。
-- [ ] 現段階では各サブドメインからAdSenseコードを外す。後日導入する際に、ログイン、登録、設定、管理、エラー、内容のない画面を広告対象から除外する。
+- [x] 2026-12-13：広告をやめたので不要。各サブドメインにAdSenseコードは無い。後日導入する際に、ログイン、登録、設定、管理、エラー、内容のない画面を広告対象から除外する。
 - [ ] 各サブドメインのログイン、登録、管理、エラー画面を一覧化し、noindexとsitemap除外をそれぞれのアプリ側で確認する。
 - [ ] `profile.webtool-labs.com` に固有のcanonical、OGP、Twitter Cardを追加するか、プロフィールサイト側の公開方針に合わせてindex方針を決める。
 
