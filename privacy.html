@@ -51,7 +51,7 @@
   <main id="main" class="apps-page">
     <header class="page-hero"><div class="container">
       <nav class="breadcrumb" aria-label="パンくずリスト"><a href="/">ホーム</a><span class="sep">/</span><span aria-current="page">プライバシーポリシー</span></nav>
-      <p class="eyebrow">Privacy</p><h1>プライバシーポリシー</h1><p>このポータルとリンク先のWebアプリを区別し、確認できている情報と未確認事項を明示します。</p><span class="updated">最終更新日：2026年12月13日</span>
+      <p class="eyebrow">Privacy</p><h1>プライバシーポリシー</h1><p>このポータルとリンク先のWebアプリを区別し、確認できている情報と未確認事項を明示します。</p><span class="updated">最終更新日：2026年12月14日</span>
     </div></header>
     <div class="reading-sections">
         <section class="section" id="scope"><div class="container"><div class="section-heading"><p class="eyebrow">01</p><h2>1. 適用範囲</h2></div><div class="prose">
@@ -77,6 +77,7 @@
             <li><a href="/services/mitonde/#data">よう見とんで：noteユーザー名、Cookie、フォロー関係、フォロー操作等</a></li>
             <li><a href="/services/rakugaki/#data">らくがきするぞ：描いた紙（ブラウザ内保存）、AIに頼んだ文と紙の画像（Googleの生成AIへ送信）、利用回数の制限用のIPアドレス等</a></li>
             <li><a href="/services/omaebaka/#data">おまえばか?：アカウント（Googleまたはメール）、表示名、戦績（試合数・勝利数・正解数）等</a></li>
+            <li>プロンプトどれだ？：遊んだ記録・ヒントの利用回数（ブラウザ内保存）、広告の配信に使われる情報等</li>
           </ul>
           <div class="notice"><p>アプリごとの保存先、保持期間、削除方法には未確認項目があります。確認できない内容を推測して「保存しない」「第三者に見られない」などと断定していません。詳細が重要な場合は、利用前にお問い合わせください。</p></div>
         </div></div></section>
@@ -86,6 +87,7 @@
             <li>お問い合わせへの回答、不具合の再現確認、データ削除依頼への対応</li>
             <li>利用状況の把握、表示・操作性・機能の改善</li>
             <li>不正利用やセキュリティ上の問題の検知・調査</li>
+            <li>広告の配信と効果測定（プロンプトどれだ？）</li>
             <li>法令や利用規約に基づく対応</li>
           </ul>
         </div></div></section>
@@ -101,6 +103,8 @@
                 <tr><th scope="row">AI相談API</th><td>麻雀の質問、手牌相談、対局中の助言</td><td>まーじゃんしよか。AI提供者と保持期間は確認中</td></tr>
                 <tr><th scope="row">お題取得API・外部画像</th><td>お絵描き用のお題と画像の表示</td><td>おえかきやろか</td></tr>
                 <tr><th scope="row">note.com</th><td>フォロー関係の確認、フォロー・フォロー解除</td><td>よう見とんで。ログイン中のCookieを通信に使用</td></tr>
+                <tr><th scope="row">Google AdSense</th><td>広告の配信（画面の広告と、ヒントと引き換えに見る広告）</td><td>プロンプトどれだ？</td></tr>
+                <tr><th scope="row">忍者AdMax</th><td>広告の配信</td><td>プロンプトどれだ？</td></tr>
               </tbody>
             </table>
           </div>
@@ -109,7 +113,7 @@
         <section class="section" id="cookies"><div class="container"><div class="section-heading"><p class="eyebrow">06</p><h2>6. Cookie・ローカルストレージ等</h2></div><div class="prose">
           <p>アクセス解析、ログイン状態、学習進捗、表示テーマ、過去に確認したユーザー名などの保持にCookieやブラウザの保存領域が利用される場合があります。ブラウザ設定からCookieやサイトデータを削除・拒否できますが、ログインや設定保存など一部機能が動作しなくなる可能性があります。</p>
           <div class="notice"><p>よう見とんでへ入力するnote.comのCookieは、アカウント操作権限を持つ重要情報です。一般的な表示設定用Cookieとは性質が異なります。仕組みとリスクを理解できない場合は入力しないでください。</p></div>
-          <p>このポータルと各Webアプリには、広告を掲載していません。</p>
+          <p>プロンプトどれだ？では、第三者配信の広告サービス（Google AdSense、忍者AdMax）を利用します。広告配信事業者は、利用者の興味に応じた広告を表示するためにCookieを使用することがあります。Googleによる広告でのCookieの使い方は<a href="https://policies.google.com/technologies/ads?hl=ja" target="_blank" rel="noopener noreferrer">広告に関するGoogleのポリシー</a>を、パーソナライズ広告の無効化は<a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Googleの広告設定</a>をご確認ください。それ以外のポータルと各Webアプリには、広告を掲載していません。</p>
         </div></div></section>
         <section class="section" id="management"><div class="container"><div class="section-heading"><p class="eyebrow">07</p><h2>7. 情報の管理、保持、第三者提供</h2></div><div class="prose">
           <p>取得した情報は、利用目的の達成と法令・セキュリティ上必要な範囲で取り扱い、不正アクセス、漏えい、改ざん等を防ぐための合理的な対策に努めます。法令に基づく場合、生命・財産の保護に必要な場合、機能提供に必要な委託・外部サービス利用の場合を除き、本人の同意なく第三者へ提供しません。</p>
